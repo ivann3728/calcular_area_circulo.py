@@ -12,7 +12,7 @@ Pseudocódigo:
 Inicio.
 
     // Paso 1: Solicitar al usuario que ingrese el radio del círculo.
-    Mostrar mensaje: "Por favor, ingrese ek radio del círculo".
+    Mostrar mensaje: "Por favor, ingrese el radio del círculo".
     Leer dato ingresado y asignarlo a la variable radio de tipo flotante.
 
     // Paso 2: Calcular el área del círculo utilizando la fórmula area = pi * radio al cuadrado.
